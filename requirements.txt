@@ -1,0 +1,8 @@
+customtkinter>=5.2.0
+openai-whisper>=20231117
+deep-translator>=1.11.4
+edge-tts>=6.1.9
+pygame>=2.5.2
+sounddevice>=0.4.6
+soundfile>=0.12.1
+numpy>=1.24.0
